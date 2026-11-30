@@ -1,7 +1,14 @@
-#workflow
-
+#workflow 
+on:
+  workflow_dispatch: 
+name: Hello
 #jobs
-
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hellow to the community
+        run: echo "Hello world"
 #steps
 
 #action

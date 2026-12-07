@@ -1,0 +1,44 @@
+rules:
+  - id: dpdpa-assessment-lookup-must-be-tenant-scoped
+    languages: [python]
+    severity: ERROR
+    message: >
+      Fetch assessments through get_assessment_for_org(db, org_id, id), which enforces tenant isolation.
+      Direct lookups by primary key can expose another organisation's data.
+    patterns:
+      - pattern-either:
+          - pattern: $DB.get(Assessment, ...)
+          - pattern: $DB.get(AssessmentResponse, ...)
+    paths: { exclude: ["backend/tests/*", "backend/app/services/assessment/service.py"] }
+  - id: dpdpa-no-eval-exec
+    languages: [python]
+    severity: ERROR
+    message: Do not evaluate dynamic code. Conditions are interpreted by eval_condition().
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: exec(...)
+  - id: dpdpa-jinja-autoescape-required
+    languages: [python]
+    severity: ERROR
+    message: Jinja2 environments rendering client data must keep autoescaping on.
+    pattern: jinja2.Environment(..., autoescape=False, ...)
+  - id: dpdpa-no-raw-sql-string-building
+    languages: [python]
+    severity: ERROR
+    message: Use SQLAlchemy expressions or bound parameters, never string-built SQL.
+    pattern-either:
+      - pattern: $DB.execute(f"...")
+      - pattern: $DB.execute("..." + $X)
+      - pattern: $DB.execute("..." % ...)
+  - id: dpdpa-no-dangerouslysetinnerhtml
+    languages: [typescript, javascript]
+    severity: ERROR
+    message: Assistant and report text must be rendered through React escaping only.
+    pattern: <$X dangerouslySetInnerHTML={...} />
+  - id: dpdpa-log-no-request-bodies
+    languages: [python]
+    severity: WARNING
+    message: Do not log free-text request fields (they may contain personal data). Log identifiers only.
+    pattern-either:
+      - pattern: logging.$F(..., body, ...)
+      - pattern: print(body)

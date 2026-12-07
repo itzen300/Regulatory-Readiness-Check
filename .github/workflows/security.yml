@@ -1,0 +1,61 @@
+name: Security
+on:
+  push: { branches: [main] }
+  pull_request:
+  schedule: [{ cron: "17 3 * * 1" }]
+permissions: { contents: read, security-events: write }
+
+jobs:
+  secrets:                       # Gitleaks: fail on any committed secret (full history)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: gitleaks/gitleaks-action@v2
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+
+  sast:                          # Semgrep: community rules + project rules in security/semgrep
+    runs-on: ubuntu-latest
+    container: { image: semgrep/semgrep:latest }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh security/semgrep/verify_rules.sh
+      - run: semgrep scan --config p/python --config p/typescript --config p/owasp-top-ten --config security/semgrep --error --metrics=off backend/app frontend/src
+
+  sca-and-config:                # Trivy: dependencies, IaC misconfig, committed secrets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aquasecurity/trivy-action@0.28.0
+        with: { scan-type: fs, scanners: "vuln,misconfig,secret", severity: "HIGH,CRITICAL", exit-code: "1", ignore-unfixed: true }
+
+  iac:                           # Checkov on Terraform
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: bridgecrewio/checkov-action@v12
+        with: { directory: infrastructure/terraform, framework: terraform, soft_fail: false }
+
+  images:                        # Build both images and scan them
+    runs-on: ubuntu-latest
+    strategy: { matrix: { image: [backend, frontend] } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f ${{ matrix.image }}/Dockerfile -t dpdpa-${{ matrix.image }}:${{ github.sha }} .
+      - uses: aquasecurity/trivy-action@0.28.0
+        with: { image-ref: "dpdpa-${{ matrix.image }}:${{ github.sha }}", severity: "HIGH,CRITICAL", exit-code: "1", ignore-unfixed: true }
+
+  dast:                          # OWASP ZAP baseline against the running compose stack
+    runs-on: ubuntu-latest
+    needs: [secrets, sast]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start stack
+        run: |
+          printf 'POSTGRES_PASSWORD=%s\nSECRET_KEY=%s\nENVIRONMENT=production\n' "$(openssl rand -hex 16)" "$(openssl rand -hex 32)" > .env
+          docker compose up -d --build
+          for i in $(seq 1 40); do curl -fs localhost:8080/ >/dev/null && curl -fs localhost:8080/api/v1/knowledge/timeline >/dev/null && break; sleep 3; done
+      - uses: zaproxy/action-baseline@v0.12.0
+        with: { target: "http://localhost:8080", rules_file_name: security/zap/rules.tsv, fail_action: true }
+      - if: always()
+        run: docker compose logs --no-color | tail -200

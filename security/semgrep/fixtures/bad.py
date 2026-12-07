@@ -1,0 +1,10 @@
+import jinja2, logging
+a = db.get(Assessment, aid)
+b = db.get(AssessmentResponse, rid)
+eval(x)
+exec(y)
+env = jinja2.Environment(autoescape=False)
+db.execute(f"select * from t where id={x}")
+db.execute("select " + x)
+logging.info("got %s", body)
+c = get_assessment_for_org(db, org, aid)

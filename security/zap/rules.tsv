@@ -1,0 +1,5 @@
+# ZAP baseline rule overrides: id<TAB>action (IGNORE | WARN | FAIL). Keep exceptions justified.
+10038	FAIL	# CSP header missing
+10020	FAIL	# Anti-clickjacking header missing
+10021	FAIL	# X-Content-Type-Options missing
+10035	WARN	# HSTS is set by the TLS-terminating load balancer in production, not by the local stack

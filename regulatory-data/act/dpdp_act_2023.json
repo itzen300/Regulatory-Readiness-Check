@@ -42,7 +42,7 @@
     },
     {
       "ref": "Section 6(9)", "title": "Consent Managers", "category": "Legal Provisions", "effective_date": "2026-11-13",
-      "summary": "Individuals may give, manage, review and withdraw consent through a registered Consent Manager. The registration regime (Rule 4) commenced one year after the Rules were published.",
+      "summary": "The Act provides for registered Consent Managers, entities through which individuals can manage their consent. The commencement notification brought this provision, together with the Rule 4 registration regime, into force one year after the Rules were published. Read the sub-section text in the Act for the exact obligations.",
       "practical": "Only relevant if you plan to act as, or integrate with, a registered Consent Manager.",
       "keywords": ["consent manager", "registration", "rule 4"]
     },

@@ -1,0 +1,42 @@
+{
+  "version": "2026-12-v1",
+  "profile_questions": [
+    {"id": "P-01", "field": "industry", "text": "Which industry best describes your organisation?", "type": "single",
+     "options": [["it_services","IT / software services"],["bfsi","Banking, financial services, insurance"],["healthcare","Healthcare and life sciences"],["ecommerce","E-commerce / retail"],["education","Education"],["manufacturing","Manufacturing / industrial"],["telecom","Telecom / media"],["public","Government / public sector"],["other","Other"]]},
+    {"id": "P-02", "field": "employees", "text": "How many people does your organisation employ?", "type": "single",
+     "options": [["1-10","1 to 10"],["11-50","11 to 50"],["51-250","51 to 250"],["251-1000","251 to 1,000"],["1000+","More than 1,000"]]},
+    {"id": "P-03", "field": "serves_india", "text": "Do you process personal data in India, or offer goods or services to individuals in India?", "type": "single",
+     "options": [["yes","Yes"],["no","No"],["unsure","I'm not sure"]]},
+    {"id": "P-04", "field": "collects_digital_pd", "text": "Do you collect or process personal data in digital form (or paper records you later digitise)?", "type": "single",
+     "options": [["yes","Yes"],["no","No"],["unsure","I'm not sure"]]},
+    {"id": "P-05", "field": "role", "text": "What is your role for most of this data?", "type": "single",
+     "help": "A Fiduciary decides why and how the data is processed. A Processor handles it on someone else's behalf.",
+     "options": [["fiduciary","We decide the purpose and means (Data Fiduciary)"],["processor","We process on behalf of customers (Data Processor)"],["both","Both, depending on the service"],["unsure","I'm not sure"]]},
+    {"id": "P-06", "field": "foreign_clients_only", "text": "Is your processing only for clients outside India, relating to non-residents of India?", "type": "single",
+     "show_if": {"field": "role", "op": "in", "value": ["processor", "both", "unsure"]},
+     "help": "Section 17 contains a narrow exemption for certain outsourcing arrangements. This tool does not decide whether it applies to you.",
+     "options": [["yes","Yes"],["no","No"],["unsure","I'm not sure"]]},
+    {"id": "P-07", "field": "data_categories", "text": "Which categories of personal data do you handle?", "type": "multi",
+     "help": "Select categories only. Do not enter any actual personal data in this tool.",
+     "options": [["contact","Contact details"],["identity","Identity information"],["financial","Financial information"],["health","Health information"],["location","Location data"],["biometric","Biometric data"],["employee","Employee / HR data"],["other","Other"]]},
+    {"id": "P-08", "field": "scale", "text": "Roughly how many individuals' personal data do you hold?", "type": "single",
+     "options": [["<10k","Fewer than 10,000"],["10k-1M","10,000 to 1 million"],[">1M","More than 1 million"]]},
+    {"id": "P-09", "field": "children_data", "text": "Do you knowingly process personal data of children (under 18)?", "type": "single",
+     "options": [["yes","Yes"],["no","No"],["unsure","I'm not sure"]]},
+    {"id": "P-10", "field": "uses_processors", "text": "Do external vendors or service providers process personal data for you?", "type": "single",
+     "options": [["yes","Yes"],["no","No"],["unsure","I'm not sure"]]},
+    {"id": "P-11", "field": "cross_border", "text": "Is personal data stored in, or accessed from, locations outside India?", "type": "single",
+     "options": [["yes","Yes"],["no","No"],["unsure","I'm not sure"]]}
+  ],
+  "answer_options": [
+    ["implemented", "Yes, in place"],
+    ["partial", "Partly in place"],
+    ["not_implemented", "No, not yet"],
+    ["unknown", "I'm not sure"]
+  ],
+  "evidence_options": [
+    ["documented", "Documented and available (policy, record, report)"],
+    ["informal", "Practised but not documented"],
+    ["none", "No evidence available"]
+  ]
+}

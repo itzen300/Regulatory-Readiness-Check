@@ -1,0 +1,42 @@
+{
+  "document": {
+    "name": "Platform Guidance (non-statutory)",
+    "type": "Platform Guidance",
+    "publication_date": "2026-12-07",
+    "source_url": "https://www.meity.gov.in/",
+    "version": "2026-12"
+  },
+  "items": [
+    {"ref": "FAQ-01", "title": "When do the DPDP obligations actually start?", "category": "DPDPA Fundamentals",
+     "summary": "The Board-related Rules started on 13 November 2025. Consent Manager registration (Rule 4) started on 13 November 2026. The main obligations for organisations (notice, consent, security safeguards, breach intimation, erasure, rights, children, Significant Data Fiduciaries, cross-border) start on 13 May 2027. Until then the older IT Act SPDI Rules continue.",
+     "practical": "Plan against 13 May 2027, working backwards for policy, tooling and evidence.", "keywords": ["when", "deadline", "commencement", "effective", "timeline", "phased"]},
+    {"ref": "FAQ-02", "title": "Do we need a DPO?", "category": "DPDPA Fundamentals",
+     "summary": "The Act requires a Data Protection Officer only for Significant Data Fiduciaries. All Data Fiduciaries must however publish a contact person who can answer questions about processing (Section 8(9), Rule 9). Many organisations appoint a DPO-equivalent voluntarily to own compliance.",
+     "practical": "Name an accountable owner now, even if a formal DPO is not yet required.", "keywords": ["dpo", "data protection officer", "contact", "appoint"]},
+    {"ref": "FAQ-03", "title": "What counts as personal data under the Act?", "category": "DPDPA Fundamentals",
+     "summary": "Any data about an individual who is identifiable by or in relation to that data. The Act does not create a separate 'sensitive personal data' class, so every category needs the same lawful basis and safeguards; sensitivity still matters when judging risk and Significant Data Fiduciary status.",
+     "practical": "Do not wait for a 'sensitive data' classification before protecting a category.", "keywords": ["personal data", "sensitive", "definition", "identifiable"]},
+    {"ref": "FAQ-04", "title": "What does 'reasonable security safeguards' mean in practice?", "category": "Security Safeguards",
+     "summary": "Section 8(5) sets the duty and Rule 6 sets the minimum: protect data through encryption, masking or tokens; control access; log and monitor access; keep backups and continuity measures; retain logs and relevant data for one year; and bind processors to equivalent safeguards. 'Reasonable' means proportionate to the data and risk, so higher-risk data warrants more.",
+     "practical": "Map each Rule 6 element to a named control, an owner and an evidence artefact such as a configuration export or review record.",
+     "keywords": ["reasonable security safeguards", "rule 6", "what does", "mean", "encryption", "logs", "evidence", "security"]},
+    {"ref": "FAQ-05", "title": "Does ISO 27001 or SOC 2 mean we are compliant?", "category": "Security Safeguards",
+     "summary": "No. These frameworks help with the security safeguards in Section 8(5) and Rule 6, but they do not address notice, consent, rights handling, children's data, erasure or breach reporting to the Data Protection Board. Treat them as supporting evidence, not as legal compliance.",
+     "practical": "Keep legal obligations, implemented controls and technical best practice as separate columns in your register.", "keywords": ["iso 27001", "soc 2", "certification", "equivalent", "compliant"]},
+    {"ref": "FAQ-06", "title": "What must a breach notification contain and how quickly?", "category": "Breach Management",
+     "summary": "Rule 7 requires telling each affected individual without delay in plain terms, and telling the Board without delay, followed by a detailed report within 72 hours (extendable on written request to the Board). The Act applies to personal data breaches regardless of size, so the practical task is a fast, rehearsed decision process.",
+     "practical": "Pre-write both notices, define who decides, and rehearse the 72-hour clock.", "keywords": ["breach", "72 hours", "notify", "board", "individuals", "incident"]},
+    {"ref": "FAQ-07", "title": "How long can we keep personal data?", "category": "Organizational Responsibilities",
+     "summary": "Only as long as the purpose requires, or until consent is withdrawn, unless a law requires retention (Section 8(7)). Rule 8 adds specific inactivity periods and 48-hour advance notice for classes listed in the Third Schedule. Logs and related traffic data are kept for at least one year.",
+     "practical": "Write a retention schedule per purpose and automate deletion, with a documented legal-hold exception.", "keywords": ["retention", "how long", "keep", "delete", "erase"]},
+    {"ref": "SCN-01", "title": "Scenario: SaaS company acting as processor for Indian customers", "category": "Practical Scenarios",
+     "summary": "A SaaS provider hosts its customers' end-user data. The customers are Data Fiduciaries and remain accountable, but they must contract with the provider and will require equivalent security safeguards, breach cooperation and deletion support. The provider should treat Rule 6 as its own baseline.",
+     "practical": "Prepare a standard data processing agreement, a deletion-on-request feature and a breach-notification commitment.", "keywords": ["saas", "processor", "vendor", "customer", "outsourcing"]},
+    {"ref": "SCN-02", "title": "Scenario: clinic collecting patient intake forms", "category": "Practical Scenarios",
+     "summary": "A clinic collects names, contact details and health information through an online form. It needs a notice at the form, valid consent or a Section 7 legitimate use for each purpose, protective storage and access limits, a retention rule, and a breach plan. Health data is not a separate legal class, but its sensitivity raises the expected level of safeguards.",
+     "practical": "Do not store identity documents or full records in the assessment tool. Describe processes only.", "keywords": ["clinic", "hospital", "patient", "health", "healthcare", "form"]},
+    {"ref": "SCN-03", "title": "Scenario: e-commerce site with marketing and a children's section", "category": "Practical Scenarios",
+     "summary": "An online retailer wants marketing consent, analytics and a section aimed at teenagers. Marketing needs specific, withdrawable consent; users under 18 need verifiable parental consent and cannot be tracked or targeted with behavioural advertising unless an exemption applies.",
+     "practical": "Separate adult and child journeys and disable ad SDKs for children.", "keywords": ["ecommerce", "marketing", "children", "teenager", "analytics", "advertising", "retail"]}
+  ]
+}

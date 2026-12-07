@@ -1,0 +1,830 @@
+{
+  "version": "2026-12-baseline",
+  "review_status": "draft_pending_legal_review",
+  "controls": [
+    {
+      "id": "DP-001",
+      "title": "Named accountability for DPDPA compliance",
+      "domain": "Governance",
+      "legal_refs": [
+        "Section 8(1)",
+        "Section 8(4)"
+      ],
+      "basis": "statutory",
+      "requirement": "A responsible owner and documented governance for compliance with the Act and Rules, covering processing done by processors.",
+      "question_id": "Q-001",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Appointment note or RACI",
+        "Steering committee minutes",
+        "Compliance policy approved by management"
+      ],
+      "remediation": "Appoint an accountable owner (DPO or equivalent), approve a privacy policy, and review progress at management level at least quarterly.",
+      "phase": "0-30",
+      "owner": "CISO / DPO",
+      "question_text": "Is there a named owner accountable for data protection compliance, with management oversight?",
+      "question_help": "Think of a DPO, privacy lead or equivalent with documented responsibility."
+    },
+    {
+      "id": "DP-002",
+      "title": "Personal data inventory and purpose register",
+      "domain": "Governance",
+      "legal_refs": [
+        "Section 4",
+        "Section 8(4)"
+      ],
+      "basis": "good_practice",
+      "requirement": "A maintained inventory of personal data, purposes, systems, retention and recipients, so that every other control has a factual basis.",
+      "question_id": "Q-002",
+      "applies_if": null,
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Data inventory / record of processing",
+        "Data flow diagrams",
+        "System owner confirmations"
+      ],
+      "remediation": "Build a data inventory per business process: categories of data, purpose, lawful ground, system, retention, processors, transfers. Review twice a year.",
+      "phase": "0-30",
+      "owner": "Privacy lead",
+      "question_text": "Do you maintain an inventory of what personal data you process, why, where it is stored and who receives it?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-003",
+      "title": "Lawful ground recorded for each purpose",
+      "domain": "Notice and Consent",
+      "legal_refs": [
+        "Section 4",
+        "Section 7"
+      ],
+      "basis": "statutory",
+      "requirement": "For each purpose, a documented ground: consent, or a specific legitimate use listed in Section 7.",
+      "question_id": "Q-003",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Purpose-to-ground matrix",
+        "Legal review memo"
+      ],
+      "remediation": "Map each purpose to consent or a named Section 7 legitimate use. Where a purpose has no ground, stop or obtain consent.",
+      "phase": "30-90",
+      "owner": "Legal / Privacy lead",
+      "question_text": "For each purpose of processing, have you documented whether it relies on consent or a specific legitimate use?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-004",
+      "title": "Standalone plain-language privacy notice",
+      "domain": "Notice and Consent",
+      "legal_refs": [
+        "Section 5",
+        "Rule 3"
+      ],
+      "basis": "rule",
+      "requirement": "A notice that stands on its own, itemises the data and purposes, and explains withdrawal, rights and the complaint route to the Board.",
+      "question_id": "Q-004",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Published notice with version history",
+        "Screenshots of notice at each collection point",
+        "Translation record"
+      ],
+      "remediation": "Rewrite the notice against Rule 3, deploy at every collection point, and version it.",
+      "phase": "30-90",
+      "owner": "Legal / Product",
+      "question_text": "Do you give individuals a clear, standalone privacy notice that lists the data and purposes and explains how to withdraw consent and complain?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-005",
+      "title": "Valid, recorded consent with easy withdrawal",
+      "domain": "Notice and Consent",
+      "legal_refs": [
+        "Section 6"
+      ],
+      "basis": "statutory",
+      "requirement": "Consent is free, specific, informed, unambiguous, given by clear affirmative action, recorded, and as easy to withdraw as to give.",
+      "question_id": "Q-005",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 4,
+      "evidence_examples": [
+        "Consent log with timestamp, notice version and purpose",
+        "Withdrawal flow screenshots",
+        "Consent change history"
+      ],
+      "remediation": "Implement granular, unticked consent capture, store a consent ledger, and provide self-service withdrawal that takes effect across systems.",
+      "phase": "30-90",
+      "owner": "Product / Engineering",
+      "question_text": "Where you rely on consent, do you capture it by clear affirmative action, keep a record of it, and let people withdraw as easily as they gave it?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-006",
+      "title": "Data accuracy and completeness checks",
+      "domain": "Data Quality",
+      "legal_refs": [
+        "Section 8(3)"
+      ],
+      "basis": "statutory",
+      "requirement": "Reasonable efforts to keep data complete, accurate and consistent where it drives decisions or is shared with another Fiduciary.",
+      "question_id": "Q-006",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 2,
+      "evidence_examples": [
+        "Validation rules",
+        "Correction procedure",
+        "Data quality reports"
+      ],
+      "remediation": "Add validation at capture, a periodic quality review and a correction route for decision-driving data.",
+      "phase": "90-180",
+      "owner": "Data owners",
+      "question_text": "Do you check accuracy and completeness of personal data used for decisions about individuals or shared with others?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-007",
+      "title": "Technical and organisational measures programme",
+      "domain": "Security",
+      "legal_refs": [
+        "Section 8(4)"
+      ],
+      "basis": "statutory",
+      "requirement": "Policies, training and tooling that make the Act and Rules operational.",
+      "question_id": "Q-007",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Information security policy",
+        "Training completion records",
+        "Control self-assessments"
+      ],
+      "remediation": "Run an annual privacy and security awareness programme, align policies to the Act, and record exceptions.",
+      "phase": "30-90",
+      "owner": "CISO",
+      "question_text": "Do you run policies and staff training that cover handling of personal data?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-008",
+      "title": "Encryption, masking or tokenisation of personal data",
+      "domain": "Security",
+      "legal_refs": [
+        "Section 8(5)",
+        "Rule 6"
+      ],
+      "basis": "rule",
+      "requirement": "Personal data is protected by encryption, obfuscation, masking or virtual tokens, in transit and at rest where reasonable.",
+      "question_id": "Q-008",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 5,
+      "evidence_examples": [
+        "TLS configuration scans",
+        "Database and disk encryption settings",
+        "Key management procedure"
+      ],
+      "remediation": "Enforce TLS everywhere, enable encryption at rest for databases, backups and file stores, manage keys centrally, and mask data in non-production.",
+      "phase": "0-30",
+      "owner": "Security / Infra",
+      "question_text": "Is personal data encrypted (or masked/tokenised) in transit and at rest?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-009",
+      "title": "Access control and periodic access review",
+      "domain": "Security",
+      "legal_refs": [
+        "Section 8(5)",
+        "Rule 6"
+      ],
+      "basis": "rule",
+      "requirement": "Access to systems and personal data is restricted on a need-to-know basis, with MFA for privileged access and periodic reviews.",
+      "question_id": "Q-009",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 5,
+      "evidence_examples": [
+        "Role matrix",
+        "Quarterly access review records",
+        "MFA enforcement report",
+        "Leaver checklist"
+      ],
+      "remediation": "Define roles, enforce MFA on admin and remote access, review access quarterly, and remove leavers within a defined SLA.",
+      "phase": "0-30",
+      "owner": "IT / Security",
+      "question_text": "Do you restrict access to personal data by role and review who has access at regular intervals?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-010",
+      "title": "Logging, monitoring and one-year log retention",
+      "domain": "Security",
+      "legal_refs": [
+        "Section 8(5)",
+        "Rule 6",
+        "Rule 8"
+      ],
+      "basis": "rule",
+      "requirement": "Access to personal data is logged and monitored, and relevant logs are retained for at least one year.",
+      "question_id": "Q-010",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 4,
+      "evidence_examples": [
+        "Log retention configuration",
+        "SIEM use cases and alerts",
+        "Sample log review"
+      ],
+      "remediation": "Centralise logs from systems holding personal data, alert on abnormal access, and set retention to at least 12 months.",
+      "phase": "30-90",
+      "owner": "SOC / Security",
+      "question_text": "Do you log and monitor access to systems holding personal data, and keep those logs for at least one year?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-011",
+      "title": "Backup and continuity measures",
+      "domain": "Security",
+      "legal_refs": [
+        "Section 8(5)",
+        "Rule 6"
+      ],
+      "basis": "rule",
+      "requirement": "Measures to continue processing and restore data if confidentiality, integrity or availability is compromised, such as tested backups.",
+      "question_id": "Q-011",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 4,
+      "evidence_examples": [
+        "Backup schedule",
+        "Restore test results",
+        "Business continuity plan"
+      ],
+      "remediation": "Back up critical personal data with encryption and offline or immutable copies; test restores at least twice a year.",
+      "phase": "30-90",
+      "owner": "IT / Infra",
+      "question_text": "Do you take protected backups of personal data and test that you can restore them?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-012",
+      "title": "Personal data breach response with 72-hour reporting",
+      "domain": "Breach Management",
+      "legal_refs": [
+        "Section 8(6)",
+        "Rule 7"
+      ],
+      "basis": "rule",
+      "requirement": "A tested plan to detect, assess, and report a breach: individuals and the Board without delay, with a detailed report to the Board within 72 hours.",
+      "question_id": "Q-012",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 5,
+      "evidence_examples": [
+        "Incident response plan",
+        "Breach notification templates",
+        "Tabletop exercise report",
+        "Contact tree"
+      ],
+      "remediation": "Add a DPDPA breach branch to the incident plan, pre-draft notices to individuals and to the Board, and run a tabletop exercise before the deadline.",
+      "phase": "0-30",
+      "owner": "CISO / Legal",
+      "question_text": "Do you have a documented, tested incident response process that can notify affected individuals and the Data Protection Board within the required times?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-013",
+      "title": "Retention schedule and automated erasure",
+      "domain": "Retention and Erasure",
+      "legal_refs": [
+        "Section 8(7)",
+        "Rule 8"
+      ],
+      "basis": "rule",
+      "requirement": "Defined retention per purpose, erasure when the purpose is served or consent is withdrawn, subject to legal retention, with advance notice where the Rules require.",
+      "question_id": "Q-013",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 4,
+      "evidence_examples": [
+        "Retention schedule",
+        "Deletion job logs",
+        "Legal hold procedure",
+        "Erasure notification template"
+      ],
+      "remediation": "Set retention by purpose, automate deletion or anonymisation, exempt legally required records explicitly, and add the advance-notice step where Rule 8 applies.",
+      "phase": "30-90",
+      "owner": "Data owners / Engineering",
+      "question_text": "Do you define how long each category of personal data is kept and erase it when the purpose is served or consent is withdrawn?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-014",
+      "title": "Processor contracts with data protection terms",
+      "domain": "Third Parties",
+      "legal_refs": [
+        "Section 8(2)",
+        "Rule 6"
+      ],
+      "basis": "statutory",
+      "requirement": "Processors are engaged only under valid contracts that require equivalent safeguards, breach cooperation and erasure.",
+      "question_id": "Q-014",
+      "applies_if": {
+        "all": [
+          {
+            "field": "role",
+            "op": "in",
+            "value": [
+              "fiduciary",
+              "both",
+              "unsure"
+            ]
+          },
+          {
+            "field": "uses_processors",
+            "op": "in",
+            "value": [
+              "yes",
+              "unsure"
+            ]
+          }
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 4,
+      "evidence_examples": [
+        "Vendor register",
+        "Signed data processing agreements",
+        "Vendor security reviews"
+      ],
+      "remediation": "Inventory vendors, add DPDPA clauses (safeguards, breach notice, sub-processing, deletion, audit support) and review high-risk vendors annually.",
+      "phase": "30-90",
+      "owner": "Procurement / Legal",
+      "question_text": "Do you have written contracts with data protection terms for every vendor that processes personal data for you?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-015",
+      "title": "Processor erasure and return",
+      "domain": "Third Parties",
+      "legal_refs": [
+        "Section 8(8)"
+      ],
+      "basis": "statutory",
+      "requirement": "Processors erase personal data when instructed and can show that they did.",
+      "question_id": "Q-015",
+      "applies_if": {
+        "all": [
+          {
+            "field": "role",
+            "op": "in",
+            "value": [
+              "fiduciary",
+              "both",
+              "unsure"
+            ]
+          },
+          {
+            "field": "uses_processors",
+            "op": "in",
+            "value": [
+              "yes",
+              "unsure"
+            ]
+          }
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Deletion instruction records",
+        "Processor deletion certificates"
+      ],
+      "remediation": "Add deletion-on-instruction and certification to vendor contracts and track completion.",
+      "phase": "90-180",
+      "owner": "Procurement / Privacy lead",
+      "question_text": "Can you make your processors delete personal data when you must erase it, and confirm that they did?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-016",
+      "title": "Published contact point for privacy queries",
+      "domain": "Rights and Grievances",
+      "legal_refs": [
+        "Section 8(9)",
+        "Rule 9"
+      ],
+      "basis": "rule",
+      "requirement": "Contact details of the DPO or designated person are published and included in responses to rights requests.",
+      "question_id": "Q-016",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 2,
+      "evidence_examples": [
+        "Website footer and notice screenshot",
+        "Monitored mailbox"
+      ],
+      "remediation": "Publish a monitored contact address and name or title on the website, notice and request acknowledgements.",
+      "phase": "0-30",
+      "owner": "Privacy lead",
+      "question_text": "Have you published a contact point (DPO or equivalent) that individuals can use for questions about their data?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-017",
+      "title": "Grievance redressal within 90 days",
+      "domain": "Rights and Grievances",
+      "legal_refs": [
+        "Section 8(10)",
+        "Section 13",
+        "Rule 14"
+      ],
+      "basis": "rule",
+      "requirement": "An effective grievance process, published, with responses within a period not exceeding 90 days.",
+      "question_id": "Q-017",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Grievance procedure",
+        "Ticket log with timestamps",
+        "Monthly SLA report"
+      ],
+      "remediation": "Stand up an intake channel, assign owners, set a target well below 90 days and report on it.",
+      "phase": "30-90",
+      "owner": "Customer ops / Privacy lead",
+      "question_text": "Do you have a published grievance process that resolves complaints about personal data within 90 days?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-018",
+      "title": "Data Principal rights handling (access, correction, erasure, nomination)",
+      "domain": "Rights and Grievances",
+      "legal_refs": [
+        "Section 11",
+        "Section 12",
+        "Section 14",
+        "Rule 14"
+      ],
+      "basis": "rule",
+      "requirement": "Individuals can request a summary of their data, correction, completion, updating and erasure, and nominate someone to act for them.",
+      "question_id": "Q-018",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "fiduciary",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Rights request procedure",
+        "Request register",
+        "Identity verification steps",
+        "System retrieval runbooks"
+      ],
+      "remediation": "Create a request intake, verify identity, build retrieval and deletion runbooks across systems and track completion.",
+      "phase": "30-90",
+      "owner": "Privacy lead / Engineering",
+      "question_text": "Can individuals request access to, correction of, or erasure of their data, and can you fulfil these requests across your systems?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-019",
+      "title": "Verifiable parental consent",
+      "domain": "Children",
+      "legal_refs": [
+        "Section 9",
+        "Rule 10",
+        "Rule 11"
+      ],
+      "basis": "rule",
+      "requirement": "Verifiable consent of a parent or lawful guardian before processing a child's data, using due-diligence verification.",
+      "question_id": "Q-019",
+      "applies_if": {
+        "all": [
+          {
+            "field": "role",
+            "op": "in",
+            "value": [
+              "fiduciary",
+              "both",
+              "unsure"
+            ]
+          },
+          {
+            "field": "children_data",
+            "op": "in",
+            "value": [
+              "yes",
+              "unsure"
+            ]
+          }
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 5,
+      "evidence_examples": [
+        "Age-gate design",
+        "Verification vendor assessment",
+        "Parental consent logs"
+      ],
+      "remediation": "Add age assurance, a verifiable parental consent flow aligned to Rule 10, and a process for guardians of persons with disabilities.",
+      "phase": "30-90",
+      "owner": "Product / Legal",
+      "question_text": "If children can use your services, do you verify the parent's identity and obtain their consent before processing the child's data?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-020",
+      "title": "No tracking, behavioural monitoring or targeted advertising for children",
+      "domain": "Children",
+      "legal_refs": [
+        "Section 9"
+      ],
+      "basis": "statutory",
+      "requirement": "Tracking, behavioural monitoring and targeted ads directed at children are disabled unless an exemption applies.",
+      "question_id": "Q-020",
+      "applies_if": {
+        "all": [
+          {
+            "field": "role",
+            "op": "in",
+            "value": [
+              "fiduciary",
+              "both",
+              "unsure"
+            ]
+          },
+          {
+            "field": "children_data",
+            "op": "in",
+            "value": [
+              "yes",
+              "unsure"
+            ]
+          }
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 4,
+      "evidence_examples": [
+        "Ad and analytics configuration for child accounts",
+        "SDK audit",
+        "Exemption analysis if relied on"
+      ],
+      "remediation": "Disable ad targeting and behavioural profiling for child users, audit SDKs and document any claimed exemption.",
+      "phase": "30-90",
+      "owner": "Product / Marketing",
+      "question_text": "For child users, have you disabled tracking, behavioural monitoring and targeted advertising?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-021",
+      "title": "Significant Data Fiduciary readiness (DPO, auditor, DPIA)",
+      "domain": "Significant Data Fiduciary",
+      "legal_refs": [
+        "Section 10",
+        "Rule 13"
+      ],
+      "basis": "rule",
+      "requirement": "If notified as significant: India-based DPO, independent data auditor, annual DPIA and audit reported to the Board, algorithmic due diligence.",
+      "question_id": "Q-021",
+      "applies_if": {
+        "all": [
+          {
+            "field": "role",
+            "op": "in",
+            "value": [
+              "fiduciary",
+              "both",
+              "unsure"
+            ]
+          },
+          {
+            "field": "sdf_indicator",
+            "op": "in",
+            "value": [
+              "possible"
+            ]
+          }
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "DPIA template and completed DPIA",
+        "Auditor engagement",
+        "Algorithm review notes"
+      ],
+      "remediation": "Prepare a DPIA method, shortlist independent auditors and identify algorithmic systems for review, ahead of any notification.",
+      "phase": "90-180",
+      "owner": "DPO / Risk",
+      "question_text": "Have you prepared for possible Significant Data Fiduciary duties (India-based DPO, DPIA, independent audit)?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-022",
+      "title": "Cross-border transfer register and monitoring",
+      "domain": "Transfers",
+      "legal_refs": [
+        "Section 16",
+        "Rule 15"
+      ],
+      "basis": "rule",
+      "requirement": "Know where personal data goes outside India and monitor for government restrictions and sector rules.",
+      "question_id": "Q-022",
+      "applies_if": {
+        "all": [
+          {
+            "field": "role",
+            "op": "in",
+            "value": [
+              "fiduciary",
+              "both",
+              "unsure"
+            ]
+          },
+          {
+            "field": "cross_border",
+            "op": "in",
+            "value": [
+              "yes",
+              "unsure"
+            ]
+          }
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 3,
+      "evidence_examples": [
+        "Transfer register",
+        "Vendor hosting locations",
+        "Monitoring log of notifications"
+      ],
+      "remediation": "Record hosting and remote-access locations, subscribe to official notifications, and check sector regulator localisation rules.",
+      "phase": "90-180",
+      "owner": "Legal / Infra",
+      "question_text": "Do you keep a record of transfers of personal data outside India and monitor restrictions that could apply?",
+      "question_help": ""
+    },
+    {
+      "id": "DP-023",
+      "title": "Processor-side safeguards and instructions",
+      "domain": "Third Parties",
+      "legal_refs": [
+        "Section 2",
+        "Section 8(2)",
+        "Rule 6"
+      ],
+      "basis": "statutory",
+      "requirement": "As a processor, act only on the Fiduciary's documented instructions, apply Rule 6-equivalent safeguards, support breach and erasure requests.",
+      "question_id": "Q-023",
+      "applies_if": {
+        "field": "role",
+        "op": "in",
+        "value": [
+          "processor",
+          "both",
+          "unsure"
+        ]
+      },
+      "effective_date": "2027-05-13",
+      "impact": 4,
+      "evidence_examples": [
+        "Customer DPA",
+        "Instruction log",
+        "Support runbooks for erasure and breach"
+      ],
+      "remediation": "Standardise a processor DPA, support customer deletion and breach notification, and document sub-processors.",
+      "phase": "30-90",
+      "owner": "Delivery / Legal",
+      "question_text": "As a processor, do you act on documented instructions from your customers and support their breach and erasure requirements?",
+      "question_help": ""
+    }
+  ]
+}

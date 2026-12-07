@@ -1,0 +1,170 @@
+{
+  "document": {
+    "name": "Digital Personal Data Protection Act, 2023",
+    "type": "Act",
+    "act_number": "Act No. 22 of 2023",
+    "publication_date": "2023-08-11",
+    "source_url": "https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf",
+    "version": "2023-original",
+    "notes": "Plain-language summaries are written by the platform team, not quoted from the statute. Always read the primary text. Effective dates follow the commencement notification of 13 Nov 2025 (calendar dates computed from the gazette's relative periods)."
+  },
+  "review_status": "draft_pending_legal_review",
+  "sections": [
+    {
+      "ref": "Section 3", "title": "Application of the Act", "category": "DPDPA Fundamentals", "effective_date": "2027-05-13",
+      "summary": "The Act covers personal data processed in India (collected digitally, or collected offline and then digitised). It also covers processing outside India when it relates to offering goods or services to people in India. Purely personal or domestic use, and certain publicly available data, are outside scope.",
+      "practical": "Foreign companies that serve Indian users, and Indian companies that process data on behalf of foreign clients, should both assess scope early.",
+      "keywords": ["applicability", "scope", "extraterritorial", "digital", "digitised"]
+    },
+    {
+      "ref": "Section 2", "title": "Definitions", "category": "Definitions", "effective_date": "2025-11-13",
+      "summary": "Key roles: a Data Principal is the individual the data is about (for a child, this includes the parent or lawful guardian). A Data Fiduciary decides the purpose and means of processing. A Data Processor processes on behalf of a Data Fiduciary. A Significant Data Fiduciary is a class notified by the Government based on volume, sensitivity, risk to rights, and similar factors. Personal data means data about an identifiable individual.",
+      "practical": "Decide for each processing activity whether you are the Fiduciary, the Processor, or both. Most obligations fall on the Fiduciary.",
+      "keywords": ["data principal", "data fiduciary", "data processor", "significant data fiduciary", "definition", "personal data", "consent manager"]
+    },
+    {
+      "ref": "Section 4", "title": "Grounds for processing personal data", "category": "Legal Provisions", "effective_date": "2027-05-13",
+      "summary": "Personal data may be processed only for a lawful purpose, and only with the individual's consent or for one of the 'certain legitimate uses' listed in the Act.",
+      "practical": "For every processing purpose, record which ground you rely on: consent or a specific legitimate use.",
+      "keywords": ["lawful purpose", "grounds", "legitimate uses", "consent"]
+    },
+    {
+      "ref": "Section 5", "title": "Notice", "category": "Legal Provisions", "effective_date": "2027-05-13",
+      "summary": "A request for consent must come with, or be preceded by, a notice telling the individual what personal data is sought and why, how to exercise rights and withdraw consent, and how to complain to the Data Protection Board.",
+      "practical": "Publish a standalone, plain-language privacy notice at every collection point and keep the language options aligned with the Act's accessibility expectations.",
+      "keywords": ["notice", "privacy notice", "transparency"]
+    },
+    {
+      "ref": "Section 6", "title": "Consent", "category": "Legal Provisions", "effective_date": "2027-05-13",
+      "summary": "Consent must be free, specific, informed, unconditional and unambiguous, given by clear affirmative action, and limited to the stated purpose. Withdrawal must be as easy as giving consent. The Data Fiduciary carries the burden of showing that valid notice was given and consent obtained. Consent obtained in breach of these requirements is not valid to that extent.",
+      "practical": "Keep consent records (who, when, which notice version, which purpose) and provide an in-product withdrawal path.",
+      "keywords": ["consent", "withdrawal", "consent record", "affirmative action"]
+    },
+    {
+      "ref": "Section 6(9)", "title": "Consent Managers", "category": "Legal Provisions", "effective_date": "2026-11-13",
+      "summary": "Individuals may give, manage, review and withdraw consent through a registered Consent Manager. The registration regime (Rule 4) commenced one year after the Rules were published.",
+      "practical": "Only relevant if you plan to act as, or integrate with, a registered Consent Manager.",
+      "keywords": ["consent manager", "registration", "rule 4"]
+    },
+    {
+      "ref": "Section 7", "title": "Certain legitimate uses", "category": "Legal Provisions", "effective_date": "2027-05-13",
+      "summary": "A closed list of situations in which personal data can be processed without consent, for example where the individual voluntarily provided data for a specified purpose, State benefits and services, legal obligations, medical emergencies, employment-related purposes and certain safety or disaster situations.",
+      "practical": "The list is exhaustive. Do not stretch 'legitimate use' to cover general marketing or analytics.",
+      "keywords": ["legitimate use", "without consent", "employment", "state", "medical emergency"]
+    },
+    {
+      "ref": "Section 8(1)", "title": "Accountability of the Data Fiduciary", "category": "Organizational Responsibilities", "effective_date": "2027-05-13",
+      "summary": "The Data Fiduciary is responsible for complying with the Act and Rules for all processing under its control, including processing done by a Data Processor on its behalf, regardless of any agreement or the individual's failure to carry out their duties.",
+      "practical": "Assign named ownership for DPDPA compliance and keep a record of decisions.",
+      "keywords": ["accountability", "responsible", "governance"]
+    },
+    {
+      "ref": "Section 8(2)", "title": "Engaging Data Processors", "category": "Organizational Responsibilities", "effective_date": "2027-05-13",
+      "summary": "A Data Fiduciary may engage a Data Processor only under a valid contract.",
+      "practical": "Inventory every vendor that touches personal data and make sure a written contract with data-protection terms exists.",
+      "keywords": ["processor", "vendor", "contract", "third party"]
+    },
+    {
+      "ref": "Section 8(3)", "title": "Completeness, accuracy and consistency", "category": "Organizational Responsibilities", "effective_date": "2027-05-13",
+      "summary": "Where personal data is likely to be used to make a decision affecting the individual, or is disclosed to another Data Fiduciary, the Fiduciary must make reasonable efforts to ensure it is complete, accurate and consistent.",
+      "practical": "Define data-quality checks for records that drive decisions such as eligibility, pricing or credit.",
+      "keywords": ["accuracy", "data quality", "completeness"]
+    },
+    {
+      "ref": "Section 8(4)", "title": "Technical and organisational measures", "category": "Security Safeguards", "effective_date": "2027-05-13",
+      "summary": "The Data Fiduciary must put appropriate technical and organisational measures in place so that the Act and Rules are effectively observed.",
+      "practical": "Policies, training, role definitions and tooling that make compliance operational rather than aspirational.",
+      "keywords": ["technical measures", "organisational measures", "policies", "training"]
+    },
+    {
+      "ref": "Section 8(5)", "title": "Reasonable security safeguards", "category": "Security Safeguards", "effective_date": "2027-05-13",
+      "summary": "The Data Fiduciary must protect personal data in its possession or under its control, including data processed by a Processor, by taking reasonable security safeguards to prevent a personal data breach. Failure carries the highest penalty tier in the Act's Schedule (up to INR 250 crore).",
+      "practical": "Rule 6 sets the minimum safeguards: encryption or similar protection, access control, logging and monitoring, backups, one-year log retention and processor contract terms.",
+      "keywords": ["security", "safeguards", "reasonable security", "breach prevention", "encryption", "penalty"]
+    },
+    {
+      "ref": "Section 8(6)", "title": "Personal data breach intimation", "category": "Breach Management", "effective_date": "2027-05-13",
+      "summary": "On a personal data breach, the Data Fiduciary must inform the Data Protection Board and each affected Data Principal in the prescribed form and manner.",
+      "practical": "Rule 7 sets the detail: intimate affected individuals without delay and the Board without delay, followed by a detailed report within 72 hours.",
+      "keywords": ["breach", "intimation", "notification", "72 hours", "board"]
+    },
+    {
+      "ref": "Section 8(7)", "title": "Erasure of personal data", "category": "Organizational Responsibilities", "effective_date": "2027-05-13",
+      "summary": "Personal data must be erased when consent is withdrawn or when it is reasonable to assume the purpose is no longer served, whichever is earlier, unless retention is required by law.",
+      "practical": "Define retention periods per data category and automate deletion. Rule 8 requires advance notice to individuals in specified cases.",
+      "keywords": ["erasure", "retention", "deletion", "purpose served", "withdrawal"]
+    },
+    {
+      "ref": "Section 8(8)", "title": "Processor erasure", "category": "Organizational Responsibilities", "effective_date": "2027-05-13",
+      "summary": "When erasure is required, the Data Fiduciary must also cause its Data Processors to erase any personal data made available to them.",
+      "practical": "Include deletion-on-instruction clauses and a verification mechanism in vendor contracts.",
+      "keywords": ["processor", "erasure", "vendor deletion"]
+    },
+    {
+      "ref": "Section 8(9)", "title": "Published contact point", "category": "Organizational Responsibilities", "effective_date": "2027-05-13",
+      "summary": "The Data Fiduciary must publish the business contact information of its Data Protection Officer, or another person who can answer individuals' questions about processing.",
+      "practical": "Publish a monitored contact address on the notice and website; Rule 9 reinforces this.",
+      "keywords": ["dpo", "contact", "data protection officer"]
+    },
+    {
+      "ref": "Section 8(10)", "title": "Grievance redressal", "category": "Data Principal Rights", "effective_date": "2027-05-13",
+      "summary": "The Data Fiduciary must provide an effective grievance redressal mechanism for individuals.",
+      "practical": "Rule 14 requires publishing how to exercise rights and resolving grievances within a period not exceeding 90 days.",
+      "keywords": ["grievance", "complaint", "redressal"]
+    },
+    {
+      "ref": "Section 9", "title": "Children's personal data", "category": "Data Principal Rights", "effective_date": "2027-05-13",
+      "summary": "Before processing the personal data of a child (under 18) or of a person with a disability who has a lawful guardian, the Fiduciary must obtain verifiable consent of the parent or guardian. Processing that is likely to cause detrimental effect on a child's well-being, tracking, behavioural monitoring and targeted advertising directed at children are prohibited, subject to exemptions notified under the Rules.",
+      "practical": "Add age-gating and a verifiable parental-consent flow if children can use your service, and disable tracking and ad targeting for those users.",
+      "keywords": ["children", "child", "minor", "parental consent", "behavioural monitoring", "targeted advertising"]
+    },
+    {
+      "ref": "Section 10", "title": "Significant Data Fiduciaries", "category": "Organizational Responsibilities", "effective_date": "2027-05-13",
+      "summary": "A Fiduciary notified as significant must appoint a Data Protection Officer based in India who reports to the board or similar body, appoint an independent data auditor, and undertake periodic Data Protection Impact Assessments and audits.",
+      "practical": "Watch for Government notification. Large-scale or sensitive processing is the likely trigger, so prepare early.",
+      "keywords": ["sdf", "significant", "dpia", "audit", "dpo", "impact assessment"]
+    },
+    {
+      "ref": "Section 11", "title": "Right to access information", "category": "Data Principal Rights", "effective_date": "2027-05-13",
+      "summary": "Individuals can request a summary of the personal data being processed, the processing activities, and the identities of other Fiduciaries and Processors with whom it has been shared.",
+      "practical": "Build a request intake and data-retrieval procedure across systems.",
+      "keywords": ["access", "right to information", "dsar", "summary"]
+    },
+    {
+      "ref": "Section 12", "title": "Right to correction and erasure", "category": "Data Principal Rights", "effective_date": "2027-05-13",
+      "summary": "Individuals can request correction, completion, updating and erasure of their personal data, subject to retention required by law.",
+      "practical": "Make correction and deletion workflows traceable end-to-end including downstream processors.",
+      "keywords": ["correction", "erasure", "right to erasure", "update"]
+    },
+    {
+      "ref": "Section 13", "title": "Right of grievance redressal", "category": "Data Principal Rights", "effective_date": "2027-05-13",
+      "summary": "Individuals have a right to readily available grievance redressal and must use it before approaching the Data Protection Board.",
+      "practical": "Track grievances with timestamps so response times can be shown to the Board.",
+      "keywords": ["grievance", "board", "complaint"]
+    },
+    {
+      "ref": "Section 14", "title": "Right to nominate", "category": "Data Principal Rights", "effective_date": "2027-05-13",
+      "summary": "Individuals can nominate another person to exercise their rights in the event of death or incapacity.",
+      "practical": "Support nominee requests in the rights workflow and define the verification steps.",
+      "keywords": ["nominate", "nominee", "death", "incapacity"]
+    },
+    {
+      "ref": "Section 16", "title": "Processing outside India", "category": "Legal Provisions", "effective_date": "2027-05-13",
+      "summary": "Transfers of personal data outside India are permitted except to countries the Central Government restricts by notification. Stricter laws in force in India for particular sectors continue to apply.",
+      "practical": "Map where data is hosted or accessed from, and monitor notifications. Sector regulators may impose their own localisation requirements.",
+      "keywords": ["cross-border", "transfer", "outside india", "localisation"]
+    },
+    {
+      "ref": "Section 17", "title": "Exemptions", "category": "Legal Provisions", "effective_date": "2027-05-13",
+      "summary": "Certain provisions do not apply in specified cases, for example enforcement of legal rights, processing by courts and regulators, prevention and investigation of offences, processing of foreign residents' data under contract with an Indian processor, approved mergers, and defaulter tracing. Startups and other classes may be exempted by notification.",
+      "practical": "Exemptions are narrow. Document the reasoning if you rely on one. Indian outsourcing processors handling foreign residents' data should read the relevant clause closely.",
+      "keywords": ["exemption", "outsourcing", "foreign", "startup", "exempt"]
+    },
+    {
+      "ref": "Schedule", "title": "Penalties", "category": "Legal Provisions", "effective_date": "2027-05-13",
+      "summary": "Indicative maximum penalties: up to INR 250 crore for failing reasonable security safeguards; up to INR 200 crore for failing breach intimation or the children's obligations; up to INR 150 crore for Significant Data Fiduciary obligations; up to INR 50 crore for other breaches; INR 10,000 for a Data Principal's breach of duty. Penalty amounts are set by the Board after inquiry.",
+      "practical": "Use the tiers to weigh risk, not to forecast a fine.",
+      "keywords": ["penalty", "fine", "250 crore", "schedule", "enforcement"]
+    }
+  ]
+}

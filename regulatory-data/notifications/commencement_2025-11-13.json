@@ -1,0 +1,11 @@
+{
+  "name": "Commencement notification and Rules publication, 13 November 2025",
+  "publication_date": "2025-11-13",
+  "source_url": "https://www.meity.gov.in/",
+  "phases": [
+    {"phase": 1, "effective_date": "2025-11-13", "provisions": "Rules 1, 2, 17-21; Act sections 1(2), 2, 18-26, 35, 38-43, 44(1), 44(3)", "meaning": "Board constitution and definitions"},
+    {"phase": 2, "effective_date": "2026-11-13", "provisions": "Rule 4; Act section 6(9) and 27(1)(d)", "meaning": "Consent Manager registration regime"},
+    {"phase": 3, "effective_date": "2027-05-13", "provisions": "Rules 3, 5-16, 22, 23; Act sections 3-5, 6(1)-(8), 6(10), 7-17, 27 except (1)(d), 28-34, 36, 37, 44(2)", "meaning": "Core Data Fiduciary obligations, rights, breach, security, penalties"}
+  ],
+  "review_status": "draft_pending_legal_review"
+}

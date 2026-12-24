@@ -1,7 +1,16 @@
 version: 2
 updates:
-  - { package-ecosystem: pip, directory: /backend, schedule: { interval: weekly } }
-  - { package-ecosystem: npm, directory: /frontend, schedule: { interval: weekly } }
+  # Major bumps (e.g. vitest 2 -> 5, TypeScript 5 -> 7) are reviewed by hand, not auto-proposed.
+  - package-ecosystem: pip
+    directory: /backend
+    schedule: { interval: weekly }
+    open-pull-requests-limit: 3
+    ignore: [{ dependency-name: "*", update-types: ["version-update:semver-major"] }]
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule: { interval: weekly }
+    open-pull-requests-limit: 3
+    ignore: [{ dependency-name: "*", update-types: ["version-update:semver-major"] }]
   - { package-ecosystem: github-actions, directory: /, schedule: { interval: weekly } }
   - { package-ecosystem: docker, directory: /backend, schedule: { interval: weekly } }
   - { package-ecosystem: terraform, directory: /infrastructure/terraform, schedule: { interval: weekly } }

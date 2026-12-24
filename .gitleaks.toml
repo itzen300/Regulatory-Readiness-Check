@@ -1,0 +1,18 @@
+# Gitleaks config: default ruleset plus an allowlist for known non-secret placeholders.
+# Anything not listed here still fails the build.
+title = "dpdpa-platform gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholder values used for local dev and tests only"
+paths = [
+  '''backend/tests/''',
+  '''security/semgrep/fixtures/''',
+  '''\.env\.example$''',
+]
+regexes = [
+  '''dev-only-insecure-secret-change-me-[0-9]+''',
+  '''test-secret-key-test-secret-key-[0-9]+''',
+]
